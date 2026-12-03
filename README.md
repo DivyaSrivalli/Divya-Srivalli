@@ -35,18 +35,15 @@
   </tr>
   </table>
   <hr>
- 
-  <table>
+
+<hr>
+<h2>Competitive Coding Profile</h2>
+<table>
     <tr>
       <td>
         <h3>Leetcode Info</h3>
-        <a href="https://leetcode.com/u/divya2301/"></a>
+        <a href="https://leetcode.com/u/divya2301/"><img src="https://leetcard.jacoblin.cool/divya2301?theme=dark&font=Baloo_2&ext=heatmap" width="500"></a>
       </td>
     </tr>
   </table>
-  
-  
-</table>
-<hr>
-<h2>Competitive Coding Profile</h2>
 
