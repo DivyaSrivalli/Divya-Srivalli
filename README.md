@@ -46,4 +46,11 @@
       </td>
     </tr>
   </table>
+<hr>
+<h2>Let's Connect</h2>
+<table>
+  <tr>
+    <td><a href="https://www.linkedin.com/in/divya-srivalli-i-4603aa32b/"><img src="https://skillicons.dev/icons?i=linkedin"></a></td>
 
+  </tr>
+</table>
