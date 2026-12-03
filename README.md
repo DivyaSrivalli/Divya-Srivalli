@@ -33,6 +33,16 @@
     <td><img src="https://skillicons.dev/icons?i=express,aws"></td>
     <td><img src="https://skillicons.dev/icons?i=arduino"></td>
   </tr>
+  <hr>
+  <h2>Competitve Coding Profile</h2>
+  <table>
+    <tr>
+      <td>
+        <h3>Leetcode Info</h3>
+        <a href="https://leetcode.com/u/divya2301/"></a>
+      </td>
+    </tr>
+  </table>
   
   
 </table>
