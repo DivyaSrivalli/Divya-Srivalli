@@ -1,7 +1,7 @@
 <p align="center">
 <img src="./intro.gif" width="450">
 </p>
-<h2>Languages, Tools and Technologies</h2>
+<h2>⚡Languages, Tools and Technologies</h2>
 <hr>
 <table>
   <tr>
@@ -37,12 +37,12 @@
   <hr>
 
 <hr>
-<h2>Competitive Coding Profile</h2>
+<h2>👩‍💻Competitive Coding Profile</h2>
 <table>
     <tr>
       <td>
         <h3>Leetcode Info</h3>
-        <a href="https://leetcode.com/u/divya2301/"><img src="https://leetcard.jacoblin.cool/divya2301?theme=dark&font=Baloo_2&ext=heatmap" width="500"></a>
+        <a href="https://leetcode.com/u/divya2301/"><img src="https://leetcard.jacoblin.cool/divya2301?theme=dark&font=Baloo_2&ext=heatmap" width="500"><span>LinkedIn</span></a>
       </td>
     </tr>
   </table>
