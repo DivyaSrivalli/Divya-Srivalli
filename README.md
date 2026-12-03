@@ -1,5 +1,6 @@
-# Divya-Srivalli
+<img
 <h2>Languages, Tools and Technologies</h2>
+<hr>
 <table>
   <tr>
     <th>Frontend & Design</th>
@@ -31,4 +32,8 @@
     <td><img src="https://skillicons.dev/icons?i=arduino"></td>
   </tr>
   
+  
 </table>
+<hr>
+<h2>Competitive Coding Profile</h2>
+
