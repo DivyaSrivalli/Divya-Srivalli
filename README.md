@@ -7,7 +7,7 @@
     <th>Editors</th>
   </tr>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=htmlcss,js,react></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,react"></td>
   </tr>
   
 </table>
