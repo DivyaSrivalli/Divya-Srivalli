@@ -33,8 +33,9 @@
     <td><img src="https://skillicons.dev/icons?i=express,aws"></td>
     <td><img src="https://skillicons.dev/icons?i=arduino"></td>
   </tr>
+  </table>
   <hr>
-  <h2>Competitve Coding Profile</h2>
+ 
   <table>
     <tr>
       <td>
