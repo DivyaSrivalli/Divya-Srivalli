@@ -1,4 +1,6 @@
-intro.gif
+<p align="center">
+<img src="./intro.gif">
+</p>
 <h2>Languages, Tools and Technologies</h2>
 <hr>
 <table>
