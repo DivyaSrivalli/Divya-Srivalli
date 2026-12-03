@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./intro.gif" width="650">
+<img src="./intro.gif" width="450">
 </p>
 <h2>Languages, Tools and Technologies</h2>
 <hr>
