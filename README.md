@@ -22,5 +22,13 @@
     <td><img src="https://skillicons.dev/icons?i=mysql,mongodb"></td>
     <td><img src="https://skillicons.dev/icons?i=linux,windows"></td>
   </tr>
+  <tr>
+    <th>Backend & cloud</th>
+    <th>Miscellaneous</th>
+  </tr>
+  <tr>
+    <td><img src="https://skillicons.dev/icons?i=express"></td>
+    <td><img src="https://skillicons.dev/icons?i=arduino"></td>
+  </tr>
   
 </table>
