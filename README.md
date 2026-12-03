@@ -1,5 +1,5 @@
 # Divya-Srivalli
-<h1>Languages, Tools and Technologies</h1>
+<h2>Languages, Tools and Technologies</h2>
 <table>
   <tr>
     <th>Frontend & Design</th>
