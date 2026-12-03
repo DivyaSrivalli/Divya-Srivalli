@@ -27,7 +27,7 @@
     <th>Miscellaneous</th>
   </tr>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=express"></td>
+    <td><img src="https://skillicons.dev/icons?i=express,aws"></td>
     <td><img src="https://skillicons.dev/icons?i=arduino"></td>
   </tr>
   
