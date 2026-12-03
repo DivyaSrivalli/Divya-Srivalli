@@ -12,4 +12,15 @@
     <td><img src="https://skillicons.dev/icons?i=vscode"></td>
   </tr>
   
+  <tr>
+    <th>Languages</th>
+    <th>Databases</th>
+    <th>Systems</th>
+  </tr>
+  <tr>
+    <td><img src="https://skillicons.dev/icons?i=java,js,c"></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,mongodb"></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,windows"></td>
+  </tr>
+  
 </table>
