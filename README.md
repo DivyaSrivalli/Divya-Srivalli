@@ -1,4 +1,4 @@
-<img
+intro.gif
 <h2>Languages, Tools and Technologies</h2>
 <hr>
 <table>
